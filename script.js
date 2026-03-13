@@ -1,7 +1,7 @@
-console.log("Site premium avançado carregado com sucesso.");
+console.log("Site de restaurante carregado com sucesso.");
 
 const elementosReveal = document.querySelectorAll(
-  ".section-header, .about-text-card, .about-side-card, .service-card, .gallery-item, .before-after-card, .before-after-text, .price-card, .testimonial-card, .map-box, .contact-info, .contact-form, .mini-card"
+  ".section-header, .about-card, .menu-card, .special-box, .testimonial-card, .contact-info, .map-box"
 );
 
 elementosReveal.forEach((elemento) => {
@@ -49,24 +49,4 @@ navLinks.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", () => {
     navLinks.classList.remove("active");
   });
-});
-
-const contactForm = document.getElementById("contactForm");
-const formStatus = document.getElementById("formStatus");
-
-contactForm.addEventListener("submit", function (e) {
-  e.preventDefault();
-
-  const nome = document.getElementById("nome").value.trim();
-  const telefone = document.getElementById("telefone").value.trim();
-  const mensagem = document.getElementById("mensagem").value.trim();
-
-  if (!nome || !telefone || !mensagem) {
-    formStatus.textContent = "Preencha todos os campos antes de enviar.";
-    return;
-  }
-
-  formStatus.textContent = "Mensagem enviada com sucesso! Em um site real, ela pode ir para WhatsApp, e-mail ou formulário externo.";
-
-  contactForm.reset();
 });
